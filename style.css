@@ -1,0 +1,25 @@
+* {
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.rabbit {
+    width: 120px;
+    height: 120px;
+    background-color: black;
+    color: greenyellow;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+.rabbit:hover {
+    background-color: darkblue;
+    color: white;
+    border-radius: 1000px;
+
+    transition: 10s;
+    transform: scale(2);
+    transform: translateX(1500px) translateY(700px);
+}
